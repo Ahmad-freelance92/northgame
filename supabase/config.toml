@@ -1,0 +1,11 @@
+[functions.checkout]
+verify_jwt = false
+
+[functions.xendit-webhook]
+verify_jwt = false
+
+[functions.creator-payouts]
+verify_jwt = false
+
+[storage]
+file_size_limit = "1GB"
